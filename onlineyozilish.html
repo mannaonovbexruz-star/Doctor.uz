@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Online qabulga yozilish va so'nggi band qilingan vaqtlarni ko'rish.">
+  <title>Online yozilish</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ["Manrope", "sans-serif"] } } } };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="booking" class="font-sans">
+  <div data-site-header></div>
+  <main class="pt-28">
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid gap-6 lg:grid-cols-[1fr_0.95fr]">
+        <article class="glass-card rounded-[2.5rem] p-8" data-reveal>
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">Online yozilish</p>
+          <h1 id="booking-page-title" class="mt-3 text-5xl font-black tracking-tight text-slate-950">Bemor qabulini 1 daqiqada band qiling</h1>
+          <p id="booking-page-description" class="mt-6 text-lg leading-8 text-slate-600">Formadagi ma'lumotlar local saqlanadi va shaxsiy kabinet bilan ulanadi. Bu prototip frontend darajasida real oqimni ko'rsatadi.</p>
+          <div id="booking-shell" class="mt-8"></div>
+          <div id="booking-result" class="mt-4"></div>
+        </article>
+        <article class="glass-card rounded-[2.5rem] p-8" data-reveal>
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">Yordamchi panel</p>
+          <h2 id="booking-sidebar-title" class="mt-3 text-3xl font-black tracking-tight text-slate-950">Joriy booking oqimi</h2>
+          <div id="branch-map-shell" class="mt-6"></div>
+          <div id="booking-list" class="mt-6 grid gap-4"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

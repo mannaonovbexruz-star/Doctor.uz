@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Klinika aloqa sahifasi, tezkor kontakt va foydali savollar.">
+  <title>Kontakt</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ["Manrope", "sans-serif"] } } } };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="contact" class="font-sans">
+  <div data-site-header></div>
+  <main class="pt-28">
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
+        <article class="glass-card rounded-[2.5rem] p-8" data-reveal>
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">Kontakt markazi</p>
+          <h1 id="contact-page-title" class="mt-3 text-5xl font-black tracking-tight text-slate-950">Bog'lanish, navbatchi liniya va klinika savollari</h1>
+          <div class="mt-8 grid gap-4 md:grid-cols-2">
+            <div class="rounded-[1.5rem] bg-white/90 p-5"><p class="text-sm text-slate-500">Telefon</p><p class="mt-2 text-xl font-black text-slate-950">+998 90 777 22 11</p></div>
+            <div class="rounded-[1.5rem] bg-white/90 p-5"><p class="text-sm text-slate-500">Ish vaqti</p><p class="mt-2 text-xl font-black text-slate-950">08:00 - 20:00</p></div>
+            <div class="rounded-[1.5rem] bg-slate-950 p-5 text-white"><p class="text-sm text-cyan-300">Manzil</p><p class="mt-2 text-xl font-black">Yunusobod, Toshkent</p></div>
+            <div class="rounded-[1.5rem] bg-emerald-50 p-5"><p class="text-sm text-emerald-700">Tezkor liniya</p><p class="mt-2 text-xl font-black text-slate-950">24/7 operator</p></div>
+          </div>
+        </article>
+        <article class="glass-card rounded-[2.5rem] p-8" data-reveal>
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">So'rov yuborish</p>
+          <form id="contact-form" class="mt-6 grid gap-4">
+            <input name="name" type="text" class="form-input" placeholder="Ismingiz" required>
+            <input name="phone" type="tel" class="form-input" placeholder="Telefon raqamingiz" required>
+            <textarea name="message" rows="6" class="form-textarea" placeholder="Savol yoki muammo haqida yozing" required></textarea>
+            <button type="submit" class="btn-primary">Xabar yuborish</button>
+            <div id="contact-result"></div>
+          </form>
+        </article>
+      </div>
+    </section>
+    <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+      <div class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
+        <article class="glass-card rounded-[2.5rem] p-8" data-reveal>
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">FAQ</p>
+          <h2 class="mt-3 text-3xl font-black tracking-tight text-slate-950">Ko'p so'raladigan savollar</h2>
+          <div id="faq-list" class="mt-6 grid gap-4"></div>
+        </article>
+        <article class="glass-card rounded-[2.5rem] p-8" data-reveal>
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">Filiallar va xarita</p>
+          <h2 id="contact-map-title" class="mt-3 text-3xl font-black tracking-tight text-slate-950">Qaysi filial sizga qulayligini tanlang</h2>
+          <div id="contact-branches-shell" class="mt-6"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

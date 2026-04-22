@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tibbiy xizmatlar, nurse workflow bloklari va klinika uchun foydali modullar.">
+  <title>Xizmatlar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ["Manrope", "sans-serif"] } } } };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="services" class="font-sans">
+  <div data-site-header></div>
+  <main class="pt-28">
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
+        <article class="glass-card rounded-[2.5rem] p-8" data-reveal>
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">Xizmatlar</p>
+          <h1 class="mt-3 text-5xl font-black tracking-tight text-slate-950">Klinika uchun foydali bo'ladigan yadro modullar</h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-600">Bu sahifa vitrina uchun emas, amaliy foyda uchun qurildi. Hamshira, administrator va bemor uchalasi uchun alohida qiymat bor.</p>
+        </article>
+        <article class="glass-card rounded-[2.5rem] p-8" data-reveal>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-[1.75rem] bg-slate-950 p-6 text-white">
+              <p class="text-sm text-cyan-300">Bemor</p>
+              <p class="mt-3 text-2xl font-black">Tez yozilish</p>
+              <p class="mt-3 text-sm leading-7 text-slate-300">Mutaxassisni tanlash, vaqt band qilish va statusni ko'rish.</p>
+            </div>
+            <div class="rounded-[1.75rem] bg-white/90 p-6">
+              <p class="text-sm text-slate-500">Hamshira</p>
+              <p class="mt-3 text-2xl font-black text-slate-950">Checklist oqimi</p>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Birlamchi ko'rikdagi asosiy ko'rsatkichlarni tizimli yig'ish.</p>
+            </div>
+            <div class="rounded-[1.75rem] bg-white/90 p-6">
+              <p class="text-sm text-slate-500">Admin</p>
+              <p class="mt-3 text-2xl font-black text-slate-950">Tartib va nazorat</p>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Band vaqtlar, kutish vaqti va navbat holatini kuzatish.</p>
+            </div>
+            <div class="rounded-[1.75rem] bg-emerald-50 p-6">
+              <p class="text-sm text-emerald-700">Growth</p>
+              <p class="mt-3 text-2xl font-black text-slate-950">Kengaytirishga tayyor</p>
+              <p class="mt-3 text-sm leading-7 text-slate-700">Keyinroq backend, SMS va real CRM bilan ulash oson.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="mx-auto max-w-7xl px-4 pb-8 sm:px-6 lg:px-8">
+      <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <article class="glass-card rounded-[2rem] p-6" data-reveal><p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">01</p><h2 class="mt-4 text-2xl font-black tracking-tight text-slate-950">Online booking</h2><p class="mt-4 text-sm leading-7 text-slate-600">Shifokor, kun, vaqt va murojaat sababini qabul qiladi. Local saqlash bilan prototip ishlaydi.</p></article>
+        <article class="glass-card rounded-[2rem] p-6" data-reveal><p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">02</p><h2 class="mt-4 text-2xl font-black tracking-tight text-slate-950">Doctor directory</h2><p class="mt-4 text-sm leading-7 text-slate-600">Filtrlangan katalog bemor uchun to'g'ri mutaxassisni topishni tezlashtiradi.</p></article>
+        <article class="glass-card rounded-[2rem] p-6" data-reveal><p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">03</p><h2 class="mt-4 text-2xl font-black tracking-tight text-slate-950">Shaxsiy kabinet</h2><p class="mt-4 text-sm leading-7 text-slate-600">Booking tarixi, kontakt so'rovlari va keyingi qabul bir joyda jamlanadi.</p></article>
+        <article class="glass-card rounded-[2rem] p-6" data-reveal><p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">04</p><h2 class="mt-4 text-2xl font-black tracking-tight text-slate-950">Hamshira paneli</h2><p class="mt-4 text-sm leading-7 text-slate-600">Kelajakda triage, dori eslatmasi va navbat boshqaruvini kengaytirish uchun mos baza.</p></article>
+        <article class="glass-card rounded-[2rem] p-6" data-reveal><p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">05</p><h2 class="mt-4 text-2xl font-black tracking-tight text-slate-950">Emergency kontakt</h2><p class="mt-4 text-sm leading-7 text-slate-600">Aloqa sahifasi orqali tezkor bog'lanish, navbatchi bo'lim va qabul oynalarini ko'rsatish mumkin.</p></article>
+        <article class="glass-card rounded-[2rem] p-6" data-reveal><p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">06</p><h2 class="mt-4 text-2xl font-black tracking-tight text-slate-950">Professional frontend</h2><p class="mt-4 text-sm leading-7 text-slate-600">Tailwind dizayn tizimi, GSAP reveal va Three.js hero bilan premium ko'rinish.</p></article>
+      </div>
+    </section>
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="glass-card rounded-[2.5rem] p-8" data-reveal>
+        <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-600">Kengaytirish uchun tavsiya</p>
+        <div class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+          <div class="rounded-[1.5rem] bg-white/90 p-5"><h3 class="text-lg font-black text-slate-950">SMS eslatma</h3><p class="mt-3 text-sm text-slate-600">Qabuldan 2 soat oldin bemorga xabar yuborish.</p></div>
+          <div class="rounded-[1.5rem] bg-white/90 p-5"><h3 class="text-lg font-black text-slate-950">Shift paneli</h3><p class="mt-3 text-sm text-slate-600">Hamshira smenalari va topshiriqlarni boshqarish.</p></div>
+          <div class="rounded-[1.5rem] bg-white/90 p-5"><h3 class="text-lg font-black text-slate-950">Analitika</h3><p class="mt-3 text-sm text-slate-600">Eng band kunlar, bekor qilingan bookinglar va bo'lim yuklamasi.</p></div>
+          <div class="rounded-[1.5rem] bg-white/90 p-5"><h3 class="text-lg font-black text-slate-950">EHR integratsiya</h3><p class="mt-3 text-sm text-slate-600">Kelajakda backend bilan ulanib haqiqiy klinika oqimiga o'tish.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
